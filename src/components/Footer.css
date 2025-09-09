@@ -1,0 +1,46 @@
+.section-footer{
+    margin: 20px 0 30px 0;
+    padding: 10px;
+}
+
+.div-footer{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+}
+
+.h3-footer{
+    text-align: none;
+}
+
+.img-footer{
+    gap: 20px;
+}
+
+.contact{
+    margin-right: 35px;
+}
+
+.email{
+    margin-left: 35px;
+}
+
+.img-github{
+    width: 50px;
+    height: 50px;
+    transition: trasnform 0.2s ease ;
+}
+
+.img-github:hover{
+    transform: scale(1.20);
+}
+
+.img-linkedin{
+    width: 50px;
+    height: 50px;
+    transition: trasnform 0.2s ease ;
+}
+
+.img-linkedin:hover{
+    transform: scale(1.20);
+}

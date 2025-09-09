@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    background-color: #0F1624;
+    color: white
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+h2{
+    font-size: 40px;
+    margin-left: 192px;
+}
+
+.icon a{
+    width: 32px;
+    height: 32px;
+    padding: 15px;
+}
+
+/* COLORs */
+
+.btn-color{
+    background: linear-gradient(270deg, #13ADC7 0%, #6978D1 66.67%, #945DD6 100%);
+}
+.color {
+    color: #FFFFFF;
+}
+
+
+/* GRID */
+
+.d-flex{
+    display: flex;
+}
+
+.jc-content-center{
+    justify-content: center;
+}
+
+.fd-direction{
+    flex-direction: column;
+}
+
+.al-center{
+    align-items: center;
+}
+
+
+.sp-around{
+    justify-content: space-around;
+}
+
+.sp-between{
+    justify-content: space-between;
+}
+
+.jc-start{
+    justify-content: flex-start;
+}
+
+.jc-end{
+    justify-content: flex-end;
+}
+
+.jc-center{
+    justify-content: center;
+}

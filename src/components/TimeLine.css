@@ -1,0 +1,65 @@
+.timeline-section {
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.timeline-section h2 {
+  font-size: 2rem;
+  margin-bottom: 60px;
+}
+
+.timeline-wrapper {
+    display: flex; 
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+}
+
+.timeline-wrapper::before{
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    border-radius: 10%;
+    background: #ccc;
+    z-index: 0;
+}
+
+
+
+.timeline-item {
+  position: relative;
+  max-width: 250px;
+  min-width: 200px; 
+  flex: 1;
+  text-align: center;
+}
+
+.timeline-dot {
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  z-index: 1;
+  border-radius: 50%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline-year {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.timeline-text {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-top: 10px;
+  line-height: 1.4;
+}

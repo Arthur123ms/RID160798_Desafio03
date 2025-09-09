@@ -1,0 +1,33 @@
+header{
+    height: 100px;
+    margin-bottom: 157px;
+    padding: 0 20px;
+    gap: 300px;
+}
+
+.nav a{
+    margin-right: 30px;
+    padding: 25px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav a:hover{
+    transform: scale(1.1);
+    color: #057777;
+}
+
+.img-github-navbar{
+    transition: transform 0.2s ease;
+}
+
+.img-github-navbar:hover{
+    transform: scale(1.20);
+}
+
+.img-linkedin-navbar{
+    transition: transform 0.2s ease;
+}
+
+.img-linkedin-navbar:hover{
+    transform: scale(1.20);
+}
